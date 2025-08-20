@@ -1,6 +1,13 @@
 repositories {
     mavenCentral()
-    google() // Needed for androidx
+    google()
+
+    maven { url = 'https://maven.brott.dev/' }
+    maven { url= "https://maven.pedropathing.com/" }
+    maven { url = "https://maven.rowanmcalpin.com/" }
+    maven { url = "https://maven.pedropathing.com/" } // Remove if you don't intend to use PedroPathing
+    maven { url = "https://maven.brott.dev/" } // Remove if you don't intend to use the FTC Dashboard (required if using PedroPathing)
+    maven { url = 'https://central.sonatype.com/repository/maven-snapshots/' }
 }
 
 dependencies {
@@ -12,6 +19,20 @@ dependencies {
     implementation 'org.firstinspires.ftc:Hardware:10.3.0'
     implementation 'org.firstinspires.ftc:FtcCommon:10.3.0'
     implementation 'org.firstinspires.ftc:Vision:10.3.0'
-    implementation 'androidx.appcompat:appcompat:1.2.0'
-}
 
+    //noinspection GradleDependency
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+
+
+
+
+    implementation 'dev.nextftc:core:1.0.0-SNAPSHOT'
+    implementation 'dev.nextftc:ftc:1.0.0-SNAPSHOT'
+    implementation 'dev.nextftc:hardware:1.0.0-SNAPSHOT'
+    implementation 'dev.nextftc:control:1.0.0-beta.2'
+    implementation 'dev.nextftc:bindings:1.0.0-rc.9'
+    implementation 'dev.nextftc:pedro:1.0.0' // If you would like to use NextPedro
+
+    implementation 'com.pedropathing:pedro:1.0.9' // Remove if you don't intend to use PedroPathing
+    implementation 'com.acmerobotics.dashboard:dashboard:0.4.16' // Remove if you don't intend to use the FTC Dashboard (required if using PedroPathing)
+}
